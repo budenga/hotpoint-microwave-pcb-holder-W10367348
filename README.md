@@ -50,6 +50,12 @@ From the repository folder, on macOS:
 
 The script also checks orientation, solid validity and interference with a reference PCB.
 
+## License
+
+Copyright (c) 2026 budenga. Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/); full text in [LICENSE](LICENSE).
+
+You may print, share and modify this for free, as long as you give credit, link to the license and say what you changed. **Commercial use is not allowed, including selling the files or printed parts.**
+
 ---
 
 Not affiliated with or endorsed by Hotpoint or Whirlpool. Names and part numbers are used only to identify the part.

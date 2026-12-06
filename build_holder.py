@@ -4,6 +4,7 @@ the finished part PCB_Holder is the Y-mirror of the construction shape (see belo
 import FreeCAD as App, Part, Mesh, MeshPart, os, sys
 OUT=os.environ.get("OUT",os.getcwd())
 doc=App.newDocument("PCB_holder")
+doc.License="CC BY-NC 4.0"; doc.LicenseURL="https://creativecommons.org/licenses/by-nc/4.0/"; doc.CreatedBy="budenga"
 V=App.Vector; R=App.Rotation
 P=[ # alias, value, source, note
 ("pcb_l",210,"MEASURED","PCB length"),("pcb_w",58,"MEASURED","PCB width"),("pcb_t",1.6,"MEASURED","PCB thickness"),
